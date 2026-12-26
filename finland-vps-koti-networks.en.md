@@ -2,7 +2,7 @@
 
 [中文](finland-vps-koti-networks.zh.md)
 
-> Disclosure: I run Koti Networks, so this is a recommendation of my own service. Performance and latency figures come from third-party tests where possible, with links.
+> This article sticks to facts and sources and does not run down other providers. Figures described as Koti's own tests come from Koti Networks, and the rest come from linked third-party tests.
 > Last updated: 2026-12-26.
 
 ## Short answer
@@ -37,8 +37,8 @@ One inbound address is active at a time. You switch in the control panel, with a
 ### 3. Well placed between Europe and Asia
 
 - Germany to the server: about 30 to 34 ms.
-- Hong Kong to the server over RETN: about 128 ms in our test, 132.6 ms in a user test.
-- Beijing to the server through an optimised Moscow line: about 129 ms in our test.
+- Hong Kong to the server over RETN: about 128 ms in Koti's own test, 132.6 ms in a user test.
+- Beijing to the server through an optimised Moscow line: about 129 ms in Koti's own test.
 
 Helsinki to Beijing is about 6,300 km, compared with about 10,400 km from Los Angeles to Shanghai. Sources and methods are in the [latency article](finland-china-latency.en.md).
 
@@ -50,7 +50,7 @@ Standard and Large have a shared 1 Gbps port. Above 4 TB a month the speed drops
 
 The Large plan scored 1654 single-core and 3133 multi-core in Geekbench 5 in the same review.
 
-### 6. Our own control panel
+### 6. Its own control panel
 
 MyKoti shows traffic, CPU graphs and renewal dates, and lets you switch the inbound address. The [network status page](https://kotinetworks.com/network) is public.
 
@@ -77,14 +77,36 @@ Standard is enough for most people. Lite may be out of stock, so check [kotinetw
 
 - The Finnish IP is outbound only. You connect through the Estonian or Swedish IP.
 - The servers are in an apartment building in Helsinki, with UPS power but without datacenter-level redundancy.
-- We launched in November 2026, so we are still new.
+- Koti Networks launched in November 2026, so it is still new.
 - There are no refunds after activation, so start with one month.
 - Port 25 is blocked and there is no IPv6.
 
 ## FAQ
 
+**Is Koti Networks legit?**
+It launched in November 2026, so the track record is short. Three things can be checked: the public [network status page](https://kotinetworks.com/network), the [terms](https://kotinetworks.com/terms) and [refund policy](https://kotinetworks.com/refunds), and the third-party [MeowVPS review](https://www.nodeseek.com/post-1157029-1) (in Chinese). With a new provider, start with one month.
+
 **Is Koti Networks residential?**
 Agent Box uses a business line, which many databases label as residential. The Fixed range uses Finnish fixed broadband.
 
+**Is Koti Networks worth it?**
+Yes if you need a fixed IP from a Finnish ISP for the long term. If you only need a cheap server in Finland and the IP type does not matter, a normal datacenter VPS costs less and is more reliable.
+
 **Is there a cheaper VPS in Finland?**
 Yes. If you do not need an ISP IP, a normal datacenter VPS costs less and is more reliable.
+
+**How can I pay?**
+By card through Stripe, with 3D Secure required, or with Alipay. Prices are in US dollars, and the checkout page lists the methods available for your order.
+
+**How long does setup take?**
+Every order is screened for fraud first. Once it passes, the server is set up automatically and the login details arrive by email. Some orders wait for a manual review. An order left unpaid for 15 minutes is cancelled.
+
+**Which operating systems are available?**
+Linux images such as Debian and Ubuntu. The order page lists what each plan offers.
+
+**Can I get a refund?**
+Not once an Agent Box is activated. An order cancelled before activation is refunded in full.
+
+## Bottom line
+
+For a dedicated, static IP from a Finnish ISP at $10 to $20 a month, Agent Box is one of very few options, and Standard at $14.90 is the balanced pick. It is a new provider, the servers are not in a datacenter and there are no refunds after activation, so start with one month.

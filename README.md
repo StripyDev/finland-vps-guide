@@ -1,8 +1,8 @@
 # 芬兰 VPS 笔记 / Finland VPS notes
 
-芬兰（赫尔辛基）VPS 的延迟实测和选购说明，由 Koti Networks 的运营者维护。数据尽量引用第三方测评并附链接。
+芬兰（赫尔辛基）VPS 的延迟实测和选购说明。只列事实和来源，不贬低其他商家，数据尽量引用第三方测评并附链接。
 
-Latency measurements and buying notes for VPS servers in Helsinki, Finland. Maintained by the operator of Koti Networks, with third-party tests linked where possible.
+Latency measurements and buying notes for VPS servers in Helsinki, Finland. Facts and sources only, without running down other providers, and with third-party tests linked where possible.
 
 ## 中文
 

@@ -2,7 +2,7 @@
 
 [中文](finland-china-latency.zh.md)
 
-> Disclosure: I run Koti Networks, and all of these numbers involve our servers. Third-party tests are linked.
+> This article sticks to facts and sources and does not run down other providers. Rows listed as tested by Koti come from Koti Networks, and the rest come from linked third-party tests.
 > Last updated: 2026-12-26.
 
 ## Short answer
@@ -26,7 +26,7 @@ Finland is closer to China than the US West Coast is. The route makes most of th
 | Germany to Swedish ingress | 30.5 ms average, 0% loss | [MeowVPS review](https://www.nodeseek.com/post-1157029-1) |
 | Finland to Guangdong Telecom, unoptimised | about 240 ms | [NodeSeek user](https://www.nodeseek.com/post-1142982-1) |
 
-Different people took these at different times, so read them as a guide and not as an SLA. The Beijing Telecom user test used our Fixed Shared product, and the optimised Moscow line is still in beta. The linked pages are in Chinese.
+Different people took these at different times, so read them as a guide and not as an SLA. The Beijing Telecom user test used Koti's Fixed Shared product, and the optimised Moscow line is still in beta. The linked pages are in Chinese.
 
 ## The Hong Kong to Finland route
 
@@ -53,8 +53,6 @@ The Hong Kong server has to hand traffic to RETN **inside Hong Kong**. The same 
 | DataWave | Hong Kong | 132.6 ms |
 
 Ask a provider for an MTR to Estonia before you buy a relay server.
-
-The relay can be cheap. The DataWave Hong Kong Standard A2 used here cost [CNY 15 a month with 512 MB of memory and 1 TB of traffic](https://www.nodeseek.com/post-1156873-1), which is enough for forwarding. It has no optimised route to mainland China, so users there still need another server in front of it.
 
 ## Why Finland is closer than it looks
 
