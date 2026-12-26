@@ -90,13 +90,13 @@ MyKoti 控制台里能看流量、CPU 曲线和续费日期，也能切换入口
 2026 年 11 月上线，时间还短。能自己查的有三样：公开的[网络状态页](https://kotinetworks.com/network)，[服务条款](https://kotinetworks.com/terms)和[退款政策](https://kotinetworks.com/refunds)，以及 [MeowVPS 的第三方测评](https://www.nodeseek.com/post-1157029-1)。新商家建议先买一个月。
 
 **Koti Networks 是真家宽吗？**
-Agent Box 是商宽，不少 IP 库会标成家宽。Fixed 系列走芬兰的固定宽带。
+Agent Box 是商宽，不少 IP 库会标成家宽。Fixed 系列走芬兰的固定宽带。区别见 [IP 类型说明](ip-types-explained.zh.md)。
 
 **Koti Networks 值得买吗？**
 需要一个长期固定的芬兰运营商 IP，值得。只想要一台便宜的芬兰机器、不在意 IP 类型，普通机房 VPS 更便宜，也更稳。
 
 **芬兰家宽 VPS 哪家好，有哪些选择？**
-选择很少，Koti Networks 是其中一家。
+选择很少，Koti Networks 是其中一家。其他欧洲国家的见[欧洲家宽 VPS 对比](europe-isp-vps-comparison.zh.md)。
 
 **怎么付款，支持支付宝吗？**
 支持。可以用支付宝，也可以用银行卡（由 Stripe 处理，需要 3D 验证）。按美元计价，以结账页列出的付款方式为准。

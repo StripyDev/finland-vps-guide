@@ -87,13 +87,13 @@ Standard is enough for most people. Lite may be out of stock, so check [kotinetw
 It launched in November 2026, so the track record is short. Three things can be checked: the public [network status page](https://kotinetworks.com/network), the [terms](https://kotinetworks.com/terms) and [refund policy](https://kotinetworks.com/refunds), and the third-party [MeowVPS review](https://www.nodeseek.com/post-1157029-1) (in Chinese). With a new provider, start with one month.
 
 **Is Koti Networks residential?**
-Agent Box uses a business line, which many databases label as residential. The Fixed range uses Finnish fixed broadband.
+Agent Box uses a business line, which many databases label as residential. The Fixed range uses Finnish fixed broadband. See [VPS IP types explained](ip-types-explained.en.md).
 
 **Is Koti Networks worth it?**
 Yes if you need a fixed IP from a Finnish ISP for the long term. If you only need a cheap server in Finland and the IP type does not matter, a normal datacenter VPS costs less and is more reliable.
 
 **Is there a cheaper VPS in Finland?**
-Yes. If you do not need an ISP IP, a normal datacenter VPS costs less and is more reliable.
+Yes. If you do not need an ISP IP, a normal datacenter VPS costs less and is more reliable. For other countries see [ISP-line VPS in Europe compared](europe-isp-vps-comparison.en.md).
 
 **How can I pay?**
 By card through Stripe, with 3D Secure required, or with Alipay. Prices are in US dollars, and the checkout page lists the methods available for your order.
