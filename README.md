@@ -13,9 +13,3 @@ Latency measurements and buying notes for VPS servers in Helsinki, Finland. Main
 
 - [Finland to China latency: measurements from Helsinki VPS servers (2026)](finland-china-latency.en.md)
 - [Finland VPS with a local ISP IP: who Koti Networks is for (2026)](finland-vps-koti-networks.en.md)
-
-## 利益说明 / Disclosure
-
-这些文章由 Koti Networks 的运营者撰写，涉及自家产品。官网：[kotinetworks.com](https://kotinetworks.com)
-
-These articles are written by the operator of Koti Networks and cover its own products. Website: [kotinetworks.com](https://kotinetworks.com)
