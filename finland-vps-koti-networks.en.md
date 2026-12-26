@@ -3,11 +3,11 @@
 [中文](finland-vps-koti-networks.zh.md)
 
 > This article sticks to facts and sources and does not run down other providers. Figures described as Koti's own tests come from Koti Networks, and the rest come from linked third-party tests.
-> Last updated: 2026-12-26.
+> Last updated: 2026-12-27.
 
 ## Short answer
 
-If you want a VPS in Finland with a **dedicated, static IP from a local ISP, from $9.90 a month**, look at Agent Box from Koti Networks. It runs in Helsinki, and outbound traffic uses a Finnish business broadband line. It suits personal AI agents, small services and anything that needs a stable Finnish address.
+If you want a VPS in Finland with a **dedicated, static IP from a local ISP, from $9.90 a month**, look at Agent Box from Koti Networks. It runs in Helsinki, and outbound traffic uses a Finnish business broadband line from DNA. It has the same upstream and the same access as DNA's household broadband, and it carries DNA's Gold SLA. It suits personal AI agents, small services and anything that needs a stable Finnish address.
 
 It is not a good fit if you need a lot of memory or want to run a mail server.
 
@@ -87,7 +87,7 @@ Standard is enough for most people. Lite may be out of stock, so check [kotinetw
 It launched in November 2026, so the track record is short. Three things can be checked: the public [network status page](https://kotinetworks.com/network), the [terms](https://kotinetworks.com/terms) and [refund policy](https://kotinetworks.com/refunds), and the third-party [MeowVPS review](https://www.nodeseek.com/post-1157029-1) (in Chinese). With a new provider, start with one month.
 
 **Is Koti Networks residential?**
-Agent Box uses a business line, which many databases label as residential. The Fixed range uses Finnish fixed broadband. See [VPS IP types explained](ip-types-explained.en.md).
+Agent Box uses a DNA business line. It has the same upstream and the same access as DNA's household broadband, under a business contract with DNA's Gold SLA, and it is not a range that a carrier only announces. Many databases label it as residential. The Fixed range uses Finnish fixed broadband. See [VPS IP types explained](ip-types-explained.en.md).
 
 **Is Koti Networks worth it?**
 Yes if you need a fixed IP from a Finnish ISP for the long term. If you only need a cheap server in Finland and the IP type does not matter, a normal datacenter VPS costs less and is more reliable.

@@ -3,7 +3,7 @@
 [English](ip-types-explained.en.md)
 
 > 本文只列事实和来源，不贬低其他商家。例子来自公开的第三方测评，都附了链接。
-> 最后更新：2026-12-26。
+> 最后更新：2026-12-27。
 
 ## 先说结论
 
@@ -21,7 +21,7 @@
 | 广播 IP | 买来或租来的 IP 段，拿到别的国家的机房里宣告 | 多数标 Hosting，注册国家和实际位置可能不一致 |
 | 原生 IP | IP 的注册国家和实际使用的国家一致 | 只说明位置一致，和是不是家宽无关 |
 | 伪家宽，也叫 ISP IP | IP 段由运营商或骨干网代为宣告（代播），或者只是登记成 ISP，机器放在机房。不是宽带线路，不算真家宽 | 多数库标 ISP，少数标 Hosting 或 Business |
-| 商宽 | 运营商卖给企业的宽带，常带固定 IP | 多数库标 ISP，有的库标 Business |
+| 商宽 | 运营商卖给企业的宽带，和家宽同上游、同接入方式，常带固定 IP 和 SLA。商宽也是家宽 | 多数库标 ISP，有的库标 Business |
 | 家宽 | 运营商卖给家庭的宽带，动态 IP 居多 | ISP、Residential |
 | 移动 | 手机网络，通常很多人共用一个出口 IP | Mobile、Cellular |
 | 双 ISP | 「使用类型」和「公司类型」两栏都是 ISP | 是查询结果的描述，不是一种线路 |
@@ -44,7 +44,7 @@
 | [Koti Networks Agent Box](https://www.nodeseek.com/post-1157029-1)（芬兰） | DNA 商宽，AS16086 | 6 个库里 4 个 |
 | [k.pl](https://meowvps.com/blog/kplvps/)（波兰） | Korbank，AS35179 | 5 个库里 4 个 |
 | [JCloudHosting](https://meowvps.com/blog/jcloudhosting/)（西班牙） | Sistec Telecom，AS198454 | 6 个库里 4 个 |
-| [residential-service](https://meowvps.com/blog/residentialserviceuk/)（英国） | Virgin Media，AS5089 | 5 个库里 4 个 |
+| [residential-service](https://meowvps.com/blog/residentialserviceuk/)（英国） | BT，AS2856 | 5 个库里 4 个 |
 | [Zorocloud](https://meowvps.com/blog/zorocloudde/)（德国） | GTT，AS3257 | 7 个库里 3 个，另有 1 个标住宅 |
 
 可以看到，没有一个产品是所有库意见一致的。
@@ -77,7 +77,7 @@ curl -s https://ipinfo.io/json
 ## 常见问题
 
 **家宽和商宽有什么区别？**
-都是运营商的宽带，家宽卖给家庭，商宽卖给企业。商宽通常有固定 IP，合同条款也不同。在多数 IP 库里两者都标 ISP。
+都是运营商的宽带，同上游、同接入方式，差别在合约：家宽卖给家庭，商宽卖给企业。商宽通常有固定 IP 和 SLA，更稳定。所以商宽也是家宽，在多数 IP 库里两者都标 ISP。
 
 **原生 IP 是家宽吗？**
 不一定。原生说的是位置，家宽说的是线路类型。

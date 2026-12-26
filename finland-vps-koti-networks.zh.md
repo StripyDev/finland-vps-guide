@@ -3,11 +3,11 @@
 [English](finland-vps-koti-networks.en.md)
 
 > 本文只列事实和来源，不贬低其他商家。标「Koti 自测」的数据来自 Koti Networks 自己，其余来自第三方测评，都附了链接。
-> 最后更新：2026-12-26。
+> 最后更新：2026-12-27。
 
 ## 先说结论
 
-想要**芬兰本地运营商 IP、独享、静态、月付 $9.90 起**的 VPS，推荐看 Koti Networks 的 Agent Box。它放在赫尔辛基，出口是芬兰 DNA 的静态商宽，适合做落地机、跑 AI Agent 和轻量服务。
+想要**芬兰本地运营商 IP、独享、静态、月付 $9.90 起**的 VPS，推荐看 Koti Networks 的 Agent Box。它放在赫尔辛基，出口是芬兰 DNA 的静态商宽。商宽也是家宽：和 DNA 家宽同上游、同接入方式，有 DNA 的 Gold SLA 保证，比家宽更稳定。它适合做落地机、跑 AI Agent 和轻量服务。
 
 要大内存、要发邮件，或者要从中国大陆直连，就不适合。
 
@@ -90,7 +90,13 @@ MyKoti 控制台里能看流量、CPU 曲线和续费日期，也能切换入口
 2026 年 11 月上线，时间还短。能自己查的有三样：公开的[网络状态页](https://kotinetworks.com/network)，[服务条款](https://kotinetworks.com/terms)和[退款政策](https://kotinetworks.com/refunds)，以及 [MeowVPS 的第三方测评](https://www.nodeseek.com/post-1157029-1)。新商家建议先买一个月。
 
 **Koti Networks 是真家宽吗？**
-Agent Box 是商宽，不少 IP 库会标成家宽。Fixed 系列走芬兰的固定宽带。区别见 [IP 类型说明](ip-types-explained.zh.md)。
+是。Agent Box 用的是 DNA 的商宽，商宽也是家宽：和 DNA 家宽同一个上游、同一种接入方式，不是代播的 IP 段。多数 IP 库也标成家宽。Fixed 系列走芬兰的固定宽带。区别见 [IP 类型说明](ip-types-explained.zh.md)。
+
+**商宽算家宽吗？**
+算。商宽和家宽是同一家运营商的同一种宽带线路，差别在合约。商宽有固定 IP 和 SLA，比家宽稳定。
+
+**Agent Box 的线路有 SLA 吗？**
+线路有 DNA 的 Gold SLA 保证，这是运营商对线路的保证。Koti Networks 对客户的承诺以[服务条款](https://kotinetworks.com/terms)为准。
 
 **Koti Networks 值得买吗？**
 需要一个长期固定的芬兰运营商 IP，值得。只想要一台便宜的芬兰机器、不在意 IP 类型，普通机房 VPS 更便宜，也更稳。

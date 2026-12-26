@@ -3,7 +3,7 @@
 [中文](ip-types-explained.zh.md)
 
 > This article sticks to facts and sources and does not run down other providers. The examples come from public third-party reviews, with links.
-> Last updated: 2026-12-26.
+> Last updated: 2026-12-27.
 
 ## Short answer
 
@@ -21,7 +21,7 @@
 | Announced (broadcast) IP | A bought or leased range announced from a datacenter in another country | Mostly Hosting, and the registered country may differ from the real location |
 | Native IP | The registered country and the country of use are the same | Says only that the location matches, not that the line is residential |
 | Pseudo-residential, also called ISP IP | A carrier or backbone network announces the range for someone else, or the range is only registered as ISP, and the server sits in a datacenter. It is not a broadband line and does not count as real residential | ISP in most databases, Hosting or Business in a few |
-| Business broadband | A carrier's line sold to companies, often with a fixed IP | ISP in most databases, Business in some |
+| Business broadband | A carrier's line sold to companies, with the same upstream and access as its household lines, often with a fixed IP and an SLA | ISP in most databases, Business in some |
 | Residential broadband | A carrier's line sold to households, mostly with dynamic IPs | ISP, Residential |
 | Mobile | A cellular network, where many users usually share one public IP | Mobile, Cellular |
 | Dual ISP | Both the usage type and the company type show ISP | A description of lookup results, not a kind of line |
@@ -44,7 +44,7 @@ These figures come from the database summary in MeowVPS reviews (in Chinese).
 | [Koti Networks Agent Box](https://www.nodeseek.com/post-1157029-1) (Finland) | DNA business broadband, AS16086 | 4 of 6 |
 | [k.pl](https://meowvps.com/blog/kplvps/) (Poland) | Korbank, AS35179 | 4 of 5 |
 | [JCloudHosting](https://meowvps.com/blog/jcloudhosting/) (Spain) | Sistec Telecom, AS198454 | 4 of 6 |
-| [residential-service](https://meowvps.com/blog/residentialserviceuk/) (UK) | Virgin Media, AS5089 | 4 of 5 |
+| [residential-service](https://meowvps.com/blog/residentialserviceuk/) (UK) | BT, AS2856 | 4 of 5 |
 | [Zorocloud](https://meowvps.com/blog/zorocloudde/) (Germany) | GTT, AS3257 | 3 of 7, plus 1 that says residential |
 
 No product gets the same answer from every database.
