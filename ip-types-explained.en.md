@@ -21,7 +21,7 @@
 | Announced (broadcast) IP | A bought or leased range announced from a datacenter in another country | Mostly Hosting, and the registered country may differ from the real location |
 | Native IP | The registered country and the country of use are the same | Says only that the location matches, not that the line is residential |
 | Pseudo-residential, also called ISP IP | A carrier or backbone network announces the range for someone else, or the range is only registered as ISP, and the server sits in a datacenter. It is not a broadband line and does not count as real residential | ISP in most databases, Hosting or Business in a few |
-| Business broadband | A carrier's line sold to companies, with the same upstream and access as its household lines, often with a fixed IP and an SLA | ISP in most databases, Business in some |
+| Business broadband | A carrier's line sold to companies, with the same upstream and access as its household lines, often with a fixed IP and an SLA. It is residential too | ISP in most databases, Business in some |
 | Residential broadband | A carrier's line sold to households, mostly with dynamic IPs | ISP, Residential |
 | Mobile | A cellular network, where many users usually share one public IP | Mobile, Cellular |
 | Dual ISP | Both the usage type and the company type show ISP | A description of lookup results, not a kind of line |
@@ -77,7 +77,7 @@ Compare at least three databases. A screenshot from one database is not enough.
 ## FAQ
 
 **What is the difference between residential and business broadband?**
-Both are carrier lines. One is sold to households and the other to companies. Business lines usually have a fixed IP and different contract terms. Most databases label both as ISP.
+Both are carrier broadband lines with the same upstream and the same access. The difference is the contract. One is sold to households and the other to companies. Business lines usually have a fixed IP and an SLA and are steadier. So business broadband is residential too, and most databases label both as ISP.
 
 **Is a native IP residential?**
 Not necessarily. Native is about location, and residential is about the kind of line.
@@ -100,4 +100,4 @@ It uses the same carrier ASN as household lines, and many databases cannot tell 
 **Does a residential IP keep an account from being restricted?**
 No. Websites look at more than the IP type, including the device, behaviour and payment method.
 
-Related: [ISP-line VPS in Europe compared](europe-isp-vps-comparison.en.md), [Finland VPS with a local ISP IP: who Koti Networks is for](finland-vps-koti-networks.en.md)
+Related: [Residential VPS in Europe compared](europe-isp-vps-comparison.en.md), [Finland residential VPS: who Koti Networks is for](finland-vps-koti-networks.en.md)

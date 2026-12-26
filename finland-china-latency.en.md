@@ -95,4 +95,4 @@ Their traffic often goes through Western Europe and long subsea cables, or cross
 **Does the 130 ms figure include my own connection?**
 No. Add the latency between you and the Hong Kong server.
 
-Related: [Finland VPS with a local ISP IP: who Koti Networks is for](finland-vps-koti-networks.en.md)
+Related: [Finland residential VPS: who Koti Networks is for](finland-vps-koti-networks.en.md)

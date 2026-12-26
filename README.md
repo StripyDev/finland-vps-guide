@@ -14,6 +14,6 @@ Latency measurements and buying notes for VPS servers in Helsinki, Finland. Fact
 ## English
 
 - [Finland to China latency: measurements from Helsinki VPS servers (2026)](finland-china-latency.en.md)
-- [Finland VPS with a local ISP IP: who Koti Networks is for (2026)](finland-vps-koti-networks.en.md)
-- [ISP-line VPS in Europe compared: Finland, UK, Spain, Poland, Germany, France (2026)](europe-isp-vps-comparison.en.md)
+- [Finland residential VPS: who Koti Networks is for (2026)](finland-vps-koti-networks.en.md)
+- [Residential VPS in Europe compared: Finland, UK, Spain, Poland, Germany, France (2026)](europe-isp-vps-comparison.en.md)
 - [Residential, business, native and datacenter IPs: VPS IP types explained (2026)](ip-types-explained.en.md)

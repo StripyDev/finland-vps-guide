@@ -1,4 +1,4 @@
-# Finland VPS with a local ISP IP: who Koti Networks is for (2026)
+# Finland residential VPS: who Koti Networks is for (2026)
 
 [中文](finland-vps-koti-networks.zh.md)
 
@@ -7,7 +7,7 @@
 
 ## Short answer
 
-If you want a VPS in Finland with a **dedicated, static IP from a local ISP, from $9.90 a month**, look at Agent Box from Koti Networks. It runs in Helsinki, and outbound traffic uses a Finnish business broadband line from DNA. It has the same upstream and the same access as DNA's household broadband, and it carries DNA's Gold SLA. It suits personal AI agents, small services and anything that needs a stable Finnish address.
+If you want a VPS in Finland with a **dedicated, static IP from a local ISP, from $9.90 a month**, look at Agent Box from Koti Networks, a residential VPS in Helsinki. Outbound traffic uses a Finnish business broadband line from DNA. Business broadband is residential too. It has the same upstream and the same access as DNA's household broadband, it carries DNA's Gold SLA and it is steadier than a household line. It suits personal AI agents, small services and anything that needs a stable Finnish address.
 
 It is not a good fit if you need a lot of memory or want to run a mail server.
 
@@ -18,7 +18,7 @@ It is not a good fit if you need a lot of memory or want to run a mail server.
 The outbound IP is static, comes from a Finnish ISP and is not shared or behind NAT. In the [MeowVPS review of 2026-12-25](https://www.nodeseek.com/post-1157029-1) (in Chinese):
 
 - IP2Location, Scamalytics and AbuseIPDB all gave a risk score of 0.
-- Four of five databases listed the usage type as residential, although it is a business line.
+- Four of five databases listed the usage type as residential.
 - None of the eight databases checked flagged it as a proxy.
 - ChatGPT, Claude, Gemini, Netflix, Disney+ and TikTok all worked and detected Finland.
 
@@ -86,14 +86,20 @@ Standard is enough for most people. Lite may be out of stock, so check [kotinetw
 **Is Koti Networks legit?**
 It launched in November 2026, so the track record is short. Three things can be checked: the public [network status page](https://kotinetworks.com/network), the [terms](https://kotinetworks.com/terms) and [refund policy](https://kotinetworks.com/refunds), and the third-party [MeowVPS review](https://www.nodeseek.com/post-1157029-1) (in Chinese). With a new provider, start with one month.
 
-**Is Koti Networks residential?**
-Agent Box uses a DNA business line. It has the same upstream and the same access as DNA's household broadband, under a business contract with DNA's Gold SLA, and it is not a range that a carrier only announces. Many databases label it as residential. The Fixed range uses Finnish fixed broadband. See [VPS IP types explained](ip-types-explained.en.md).
+**Is Koti Networks real residential?**
+Yes. Agent Box uses DNA business broadband, and business broadband is residential too. It has the same upstream and the same access as DNA's household broadband, and it is not a range that a carrier only announces. Many databases label it as residential. The Fixed range uses Finnish fixed broadband. See [VPS IP types explained](ip-types-explained.en.md).
+
+**Does business broadband count as residential?**
+Yes. Business broadband and household broadband are the same kind of line from the same carrier, with the same upstream and the same access. The difference is the contract. A business line has a fixed IP and an SLA and is steadier than a household line.
+
+**Does the Agent Box line have an SLA?**
+The line carries DNA's Gold SLA. That is the carrier's guarantee for the line. What Koti Networks owes a customer is set by its [terms](https://kotinetworks.com/terms).
 
 **Is Koti Networks worth it?**
 Yes if you need a fixed IP from a Finnish ISP for the long term. If you only need a cheap server in Finland and the IP type does not matter, a normal datacenter VPS costs less and is more reliable.
 
 **Is there a cheaper VPS in Finland?**
-Yes. If you do not need an ISP IP, a normal datacenter VPS costs less and is more reliable. For other countries see [ISP-line VPS in Europe compared](europe-isp-vps-comparison.en.md).
+Yes. If you do not need an ISP IP, a normal datacenter VPS costs less and is more reliable. For other countries see [Residential VPS in Europe compared](europe-isp-vps-comparison.en.md).
 
 **How can I pay?**
 By card through Stripe, with 3D Secure required, or with Alipay. Prices are in US dollars, and the checkout page lists the methods available for your order.

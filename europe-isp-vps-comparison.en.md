@@ -1,4 +1,4 @@
-# ISP-line VPS in Europe compared: Finland, UK, Spain, Poland, Germany, France (2026)
+# Residential VPS in Europe compared: Finland, UK, Spain, Poland, Germany, France (2026)
 
 [中文](europe-isp-vps-comparison.zh.md)
 
@@ -9,6 +9,7 @@
 
 - There are few VPS products in Europe with a carrier IP. Those with a public review are in **Finland, the UK, Spain, Poland and Turkey**.
 - The lines in **Spain and Poland** belong to small regional carriers, not to national ones.
+- Business broadband is residential too. It is the same carrier and the same kind of broadband line under a business contract.
 - In **Germany and France** the reviewed products are pseudo-residential, not real residential. A carrier or backbone network announces the range and the server sits in a datacenter.
 - Monthly prices run from EUR 2.95 to USD 20. The gap comes mostly from the kind of line and the specs, so price alone says little.
 - The reviews are written for users in China, and each of them recommends reaching these servers through a European relay server.
@@ -27,7 +28,7 @@ The labels are explained in [VPS IP types explained](ip-types-explained.en.md).
 
 Notes:
 
-- The Koti Networks Standard plan is USD 14.90 with a 1 Gbps port and fair-use unlimited traffic. Each server also has inbound IPs in Estonia and Sweden. The line is DNA business broadband, with the same upstream and the same access as DNA's household broadband, and it carries DNA's Gold SLA (the carrier's guarantee for the line). DNA is one of Finland's three large carriers. Koti Networks launched in November 2026 and is still new.
+- The Koti Networks Standard plan is USD 14.90 with a 1 Gbps port and fair-use unlimited traffic. Each server also has inbound IPs in Estonia and Sweden. The line is DNA business broadband, which is residential too, with the same upstream and the same access as DNA's household broadband, and it carries DNA's Gold SLA (the carrier's guarantee for the line). DNA is one of Finland's three large carriers. Koti Networks launched in November 2026 and is still new.
 - k.pl costs PLN 14.45 on a 24-month contract. Korbank is a regional carrier in Poland, not a national one. The IP in the review had been abused by its previous user, and the same range held other flagged IPs.
 - The JCloudHosting price is for the ECO range. There are also HIGH (from EUR 3.98) and RYZEN (from EUR 9.98). Sistec Telecom is a small regional carrier in southern Spain. The review says little is known about the provider, that its reliability and support are unclear, and recommends paying monthly.
 - On the BT plan of residential-service the review measured a port that moved between 50 and 100 Mbps. The review classes the same provider's Virgin Media plan as pseudo-residential, so it is in the next table.
@@ -79,9 +80,12 @@ The reviews listed here have no real residential line in Germany, only pseudo-re
 The reviews listed here have no real residential line in France, only the Yinnet pseudo-residential product in Paris.
 
 **What are the options in Finland?**
-The one with a public review is Koti Networks. Agent Box uses a DNA business line with the same upstream and access as DNA's household broadband, which most databases label as residential. See [this article](finland-vps-koti-networks.en.md).
+The one with a public review is Koti Networks. Agent Box uses DNA business broadband, which is residential too, with the same upstream and access as DNA's household broadband. Most databases label it as residential. See [this article](finland-vps-koti-networks.en.md).
+
+**Does business broadband count as residential?**
+Yes. Business broadband and household broadband are the same kind of line from the same carrier, with the same upstream and the same access. The difference is the contract. A business line has a fixed IP and an SLA and is steadier than a household line.
 
 **Residential line or pseudo-residential product?**
 Pseudo-residential is not real residential, and a range that a carrier only announces does not count. If the IP has to come from a carrier's broadband line, use the first table. If an ISP label in most databases is enough, the second table is cheaper.
 
-Related: [VPS IP types explained](ip-types-explained.en.md), [Finland VPS with a local ISP IP: who Koti Networks is for](finland-vps-koti-networks.en.md)
+Related: [VPS IP types explained](ip-types-explained.en.md), [Finland residential VPS: who Koti Networks is for](finland-vps-koti-networks.en.md)
