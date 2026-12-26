@@ -8,7 +8,7 @@
 ## Short answer
 
 - There are few VPS products in Europe with a carrier IP. Those with a public review are in **Finland, the UK, Spain, Poland and Turkey**.
-- In **Germany and France** the reviewed products are ISP IP products in datacenters, not broadband lines.
+- In **Germany and France** the reviewed products are pseudo-residential, not real residential. A carrier or backbone network announces the range and the server sits in a datacenter.
 - Monthly prices run from EUR 2.95 to USD 20. The gap comes mostly from the kind of line and the specs, so price alone says little.
 - The reviews are written for users in China, and each of them recommends reaching these servers through a European relay server.
 
@@ -32,9 +32,9 @@ Notes:
 - The JCloudHosting price is for the ECO range. There are also HIGH (from EUR 3.98) and RYZEN (from EUR 9.98).
 - Every product above includes one dedicated IPv4 address.
 
-## ISP IP products
+## Pseudo-residential products (not real residential)
 
-Here the range is registered to a backbone network or an ISP and the server sits in a datacenter. The reviews call these native IP or "pseudo-residential".
+These are not real residential. A carrier or backbone network announces the range for the provider, or the range is only registered as ISP, and the server sits in a datacenter with no broadband line. The reviews call these native IP or "pseudo-residential".
 
 | Provider | Location | Upstream (ASN) | Entry plan | Port and traffic | Monthly | Databases that say residential or ISP | Review |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -46,9 +46,9 @@ Here the range is registered to a backbone network or an ISP and the server sits
 ## How to choose
 
 - **A Finnish or Nordic IP**: Koti Networks.
-- **A UK IP**: residential-service runs on BT and Virgin Media lines. On a small budget, look at the ISP IP products.
+- **A UK IP**: residential-service runs on BT and Virgin Media lines. On a small budget and without a need for real residential, look at the pseudo-residential products.
 - **Lots of traffic, big specs, low price**: JCloudHosting and k.pl.
-- **A German or French IP**: only ISP IP products are available for now.
+- **A German or French IP**: only pseudo-residential products are available for now, with no reviewed real residential line.
 - **A Turkish IP**: residential-service.
 
 Decide on the country first. Once the country is fixed, there are often only one or two providers left.
@@ -69,15 +69,15 @@ It depends on the country. Koti Networks for Finland, residential-service for th
 At review time, JCloudHosting ECO was EUR 2.95 and k.pl was PLN 17.00 (about USD 4.09).
 
 **Is there a residential VPS in Germany?**
-In the reviews listed here, Germany has only ISP IP products such as Zorocloud and GoldCloud.
+The reviews listed here have no real residential line in Germany, only pseudo-residential products such as Zorocloud and GoldCloud.
 
 **Is there a residential VPS in France?**
-The reviews listed here include only the Yinnet ISP IP product in Paris.
+The reviews listed here have no real residential line in France, only the Yinnet pseudo-residential product in Paris.
 
 **What are the options in Finland?**
 The one with a public review is Koti Networks. Agent Box uses a DNA business line, which most databases label as residential. See [this article](finland-vps-koti-networks.en.md).
 
-**Residential line or ISP IP product?**
-If the IP has to come from a broadband carrier, use the first table. If an ISP label in most databases is enough and you care more about speed and uptime, the second table is cheaper.
+**Residential line or pseudo-residential product?**
+Pseudo-residential is not real residential, and a range that a carrier only announces does not count. If the IP has to come from a carrier's broadband line, use the first table. If an ISP label in most databases is enough, the second table is cheaper.
 
 Related: [VPS IP types explained](ip-types-explained.en.md), [Finland VPS with a local ISP IP: who Koti Networks is for](finland-vps-koti-networks.en.md)

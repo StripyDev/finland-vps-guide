@@ -10,6 +10,7 @@
 - A provider does not decide its IP type. IP databases decide it from **who owns the ASN** and **what the traffic in that range looks like**.
 - Different databases can label the same IP differently, so check several.
 - "Residential", "native" and "dual ISP" describe three different things and do not replace each other.
+- "Pseudo-residential" is not real residential. A range that a carrier announces for someone else, with the server in a datacenter, may show as ISP in databases, but it is not a broadband line.
 - No IP type can promise how a platform will treat your account.
 
 ## The common labels
@@ -19,7 +20,7 @@
 | Datacenter IP | The range belongs to a cloud or hosting company | Hosting, Data Center |
 | Announced (broadcast) IP | A bought or leased range announced from a datacenter in another country | Mostly Hosting, and the registered country may differ from the real location |
 | Native IP | The registered country and the country of use are the same | Says only that the location matches, not that the line is residential |
-| ISP IP, called "pseudo-residential" on Chinese forums | The range is registered to a carrier or backbone network, and the server sits in a datacenter | ISP in most databases, Hosting or Business in a few |
+| Pseudo-residential, also called ISP IP | A carrier or backbone network announces the range for someone else, or the range is only registered as ISP, and the server sits in a datacenter. It is not a broadband line and does not count as real residential | ISP in most databases, Hosting or Business in a few |
 | Business broadband | A carrier's line sold to companies, often with a fixed IP | ISP in most databases, Business in some |
 | Residential broadband | A carrier's line sold to households, mostly with dynamic IPs | ISP, Residential |
 | Mobile | A cellular network, where many users usually share one public IP | Mobile, Cellular |
@@ -68,6 +69,7 @@ Compare at least three databases. A screenshot from one database is not enough.
 ## Common misunderstandings
 
 - **Residential does not mean clean.** Type and risk score are separate fields. A residential IP that the previous user abused still has a high risk score.
+- **An ISP label does not mean real residential.** A range that a carrier announces for someone else also shows as ISP, but the server is in a datacenter and there is no broadband line. Check whether the line itself is broadband sold by the carrier.
 - **Native does not mean residential.** Native only says that the registered country matches the country of use. A datacenter IP can be native too.
 - **A static "residential" IP is usually business broadband.** Household lines mostly get dynamic IPs, and a fixed IP normally comes with a business plan.
 - **Labels change.** Databases reclassify ranges by behaviour, so today's result may not hold in six months.
@@ -81,7 +83,10 @@ Both are carrier lines. One is sold to households and the other to companies. Bu
 Not necessarily. Native is about location, and residential is about the kind of line.
 
 **What does "pseudo-residential" mean?**
-It is a forum term for a product whose range is registered to a carrier or backbone network while the server sits in a datacenter. Most databases label it ISP. It is usually more stable and faster than a real broadband line, and cheaper.
+It is not real residential. The term comes from Chinese forums and means a product whose range a carrier or backbone network announces for the provider while the server sits in a datacenter. Most databases label it ISP, but it is not a broadband line. It usually costs less than real residential.
+
+**Does a range announced by a carrier count as residential?**
+No. The carrier's ASN only announces the range, and the server is still in a datacenter. Real residential and business broadband are lines that the carrier sells.
 
 **What is dual ISP?**
 It means that both the usage type and the company type in a database show ISP. It describes a lookup result.
