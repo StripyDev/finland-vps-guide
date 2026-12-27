@@ -91,4 +91,4 @@
 **家宽和「伪家宽」怎么选？**
 伪家宽不是真家宽，运营商代播的 IP 段不能算。需要 IP 确实来自运营商的宽带线路，选上面第一张表。只需要多数库显示 ISP，第二张表更便宜。
 
-相关：[IP 类型说明](ip-types-explained.zh.md)，[芬兰家宽、商宽 VPS 推荐：Koti Networks 适合谁](finland-vps-koti-networks.zh.md)
+相关：[IP 类型说明](ip-types-explained.zh.md)，[芬兰家宽、商宽 VPS 推荐：Koti Networks 适合谁](finland-vps-koti-networks.zh.md)，Koti Networks 官网的[欧洲家宽 VPS 对比](https://kotinetworks.com/jiakuan/europe)和[芬兰家宽 VPS 说明](https://kotinetworks.com/jiakuan)

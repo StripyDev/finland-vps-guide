@@ -125,3 +125,5 @@ Agent Box 开通后不退款。开通前被取消的订单全额退。
 ## 结论
 
 要一个独享、静态的芬兰运营商 IP，预算在每月 $10 到 $20，Agent Box 是少有的选择，标准款 $14.90 最均衡。它是新商家，机器不在数据中心，开通后不退款，所以先买一个月试。
+
+相关：Koti Networks 官网的[芬兰家宽 VPS 说明](https://kotinetworks.com/jiakuan)和[欧洲家宽 VPS 对比](https://kotinetworks.com/jiakuan/europe)，[IP 类型说明](ip-types-explained.zh.md)，[欧洲家宽 VPS 对比](europe-isp-vps-comparison.zh.md)

@@ -11,6 +11,8 @@ Latency measurements and buying notes for VPS servers in Helsinki, Finland. Fact
 - [欧洲家宽 VPS 对比：芬兰、英国、西班牙、波兰、德国、法国（2026）](europe-isp-vps-comparison.zh.md)
 - [家宽、商宽、原生 IP、机房 IP 有什么区别？VPS 的 IP 类型说明（2026）](ip-types-explained.zh.md)
 
+Koti Networks 官网上的说明页：[芬兰家宽 VPS](https://kotinetworks.com/jiakuan)，[欧洲家宽 VPS 对比](https://kotinetworks.com/jiakuan/europe)。
+
 ## English
 
 - [Finland to China latency: measurements from Helsinki VPS servers (2026)](finland-china-latency.en.md)
