@@ -1,6 +1,6 @@
-# 芬兰 VPS 笔记 / Finland VPS notes
+# 芬兰家宽 VPS 与欧洲家宽 VPS 笔记 / Finland and Europe residential VPS notes
 
-芬兰（赫尔辛基）VPS 的延迟实测和选购说明。只列事实和来源，不贬低其他商家，数据尽量引用第三方测评并附链接。
+芬兰家宽 VPS、欧洲家宽 VPS 的选购说明，和芬兰（赫尔辛基）到中国的延迟实测。只列事实和来源，不贬低其他商家，数据尽量引用第三方测评并附链接。
 
 Latency measurements and buying notes for VPS servers in Helsinki, Finland. Facts and sources only, without running down other providers, and with third-party tests linked where possible.
 
